@@ -18,7 +18,7 @@
     - Run command: __`aws emr create-default-roles`__
 
 1. __Create an Inbound Rule to allow accessing the AWS EMR master server through the command-line__:
-    - Visit the [__Northern California region for the Elastic Compute Cloud (EC2) service__ > __Security Groups__](https://us-east-1.console.aws.amazon.com/ec2/v2/home?region=us-east-1#SecurityGroups)
+    - Visit the [__Us-east-1 region for the Elastic Compute Cloud (EC2) service__ > __Security Groups__](https://us-east-1.console.aws.amazon.com/ec2/v2/home?region=us-east-1#SecurityGroups)
     - Find and click on the security group __`ElasticMapReduce-master`__
     - In the __Inbound__ tab underneath, click on __Edit__
     - Add the following inbound security rule, or make sure one such already exists:
