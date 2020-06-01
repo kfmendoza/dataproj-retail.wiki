@@ -10,7 +10,7 @@
 
 1. __Set up an `S3` storage bucket__: go to the [__AWS Simple Storage Service (AWS S3)__](https://console.aws.amazon.com/s3) console and __create a bucket in us-east-1__
 
-1. __Set up an `EC2` key pair named "keypair"__: go to the [Northern California region for the Elastic Compute Cloud (EC2) service](https://us-east-1.console.aws.amazon.com/ec2/v2/#KeyPairs) and create a new security key pair named __"keypair"__. After the key pair is created, you'll be asked by AWS to download a file __`keypair.pem`__. Download it and keep it in a safe folder of your choice. 
+1. __Set up an `EC2` key pair named "keypair"__: go to the [Us-east-1 region for the Elastic Compute Cloud (EC2) service](https://us-east-1.console.aws.amazon.com/ec2/v2/#KeyPairs) and create a new security key pair named __"keypair"__. After the key pair is created, you'll be asked by AWS to download a file __`keypair.pem`__. Download it and keep it in a safe folder of your choice. 
 
 1. __Create "Default Access Roles" for AWS EMR__:
     - Open a shell-script command-line terminal
