@@ -10,5 +10,5 @@ _https://github.com/kfmendoza/dataproj-retail/tree/master/data-model/logical._
 
 #### Physical Data Models
 _Physical data models are found here: https://github.com/kfmendoza/dataproj-retail/tree/master/data-model/physical_
-Data lake: Hive
-Data warehouse: Redshift (optional for now)
+- Data lake: Hive
+- Data warehouse: Redshift (optional for now)
